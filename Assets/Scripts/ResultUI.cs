@@ -15,12 +15,12 @@ public class ResultUI : MonoBehaviour
         {
             int score = Mathf.FloorToInt(GameSession.FinalScore);
 
-            scoreText.text = $"Score: {score}";
+            scoreText.text = $"Distance\n {score} m";
         }
 
         if (bestScoreText != null)
         {
-            bestScoreText.text = $"Best Score: {GameSession.BestScore}";
+            bestScoreText.text = $"Farest Distance\n {GameSession.BestScore} m";
         }
     }
 
