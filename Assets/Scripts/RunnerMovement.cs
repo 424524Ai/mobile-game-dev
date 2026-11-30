@@ -260,7 +260,7 @@ public class RunnerMovement : MonoBehaviour
         if (currentScore == lastDisplayedScore)
             return;
 
-        scoreText.SetText("Score: {0}", currentScore);
+        scoreText.SetText("{0} m", currentScore);
         lastDisplayedScore = currentScore;
     }
 

@@ -40,8 +40,8 @@ public class WalletHud : MonoBehaviour
     // Updates the HUD when wallet data changes.
     private void Refresh()
     {
-        coinsText.text = $"Coins: {wallet.Coins}";
-        upgradeText.text = $"Upgrade Lv.{wallet.Level} - {wallet.NextCost} Coins";
+        coinsText.text = wallet.Coins.ToString();
+        upgradeText.text = $"Upgrade Lv.{wallet.Level} \n {wallet.NextCost} Coins";
         upgradeButton.interactable = wallet.Coins >= wallet.NextCost;
     }
 
