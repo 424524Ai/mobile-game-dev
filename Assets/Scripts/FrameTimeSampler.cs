@@ -9,6 +9,15 @@ public class FrameTimeSampler : MonoBehaviour
     readonly float[] _sorted = new float[N];
     int _i;
 
+    // Disable performance sampling in non-development builds.
+    private void Awake()
+    {
+        if (!Debug.isDebugBuild)
+        {
+            enabled = false;
+        }
+    }
+
     void Update()
     {
         _ms[_i++] = Time.unscaledDeltaTime * 1000f;

@@ -1,7 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
-using System.Threading;
 public class RunnerMovement : MonoBehaviour
 {
     [SerializeField] private TMP_Text scoreText;
