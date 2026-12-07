@@ -12,11 +12,10 @@
 | Obstacle generation variety | The obstacle generator sometimes spawns the same obstacle type repeatedly in consecutive sections, reducing variety during a run. | Review the random selection logic and test ways to avoid excessive repetition while maintaining fair obstacle patterns. |
 
 ### Incomplete Features and Polish
-| Item | Current status | Planned follow-up |
-|---|---|---|
-| Game UI | The current interface is functional but visually basic and needs further polish. | Improve the appearance and layout of the main menu, gameplay HUD, pause screen and other UI elements. |
-| Mission system | The planned mission system has not yet been added to the game. | Design and implement missions, then test their integration with the core endless-runner loop. |
-| Gesture onboarding | A playtester had difficulty identifying jump and roll gestures and tried to jump over an obstacle that required rolling. | Add a short tutorial explaining swipe controls and obstacle responses. |
+| Item               | Current status                                                                                                           | Planned follow-up                                                                                     |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------- |
+| Mission system     | The planned mission system has not yet been added to the game.                                                           | Design and implement missions, then test their integration with the core endless-runner loop.         |
+| Gesture onboarding | A playtester had difficulty identifying jump and roll gestures and tried to jump over an obstacle that required rolling. | Add a short tutorial explaining swipe controls and obstacle responses.                                |
 
 ## Testing and Evidence Limitations
 

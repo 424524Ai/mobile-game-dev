@@ -130,3 +130,22 @@ All sampled memory measurements are within the proposed project budgets. No imme
 - The actual duration represented by the saved Profiler capture was not independently verified.
 
 
+### Release APK Size
+
+|Metric|Value|
+|---|---|
+|APK Name|Forward-W09-release-test.apk|
+|Build Type|Signed Release|
+|CA2 APK Size|35.33 MiB|
+|Week 9 APK Size|40.3 MiB|
+|Size Increase|4.97 MiB (14.1%)|
+
+The APK size increased following the addition of polished UI assets, background music, sound effects and other project changes.
+
+The signed Release APK was successfully installed directly through the file manager on OnePlus PHB110 without ADB.
+
+Application launch, gameplay and ten pause-and-resume cycles were tested successfully.
+
+The contribution of individual assets to the APK size increase was not measured separately.
+
+

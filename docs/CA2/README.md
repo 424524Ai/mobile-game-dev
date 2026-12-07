@@ -20,6 +20,25 @@
 - `LINKS.txt` — repository and tagged-release links
 
 
+## Build Instructions
+
+1. Clone the project repository.
+    
+2. Open the project using Unity 6000.6.0f1.
+    
+3. Ensure Android Build Support, Android SDK, NDK and OpenJDK are installed.
+    
+4. Open File > Build Profiles and select the Android Release profile.
+    
+5. Ensure the scripting backend is IL2CPP and the target architecture is ARM64.
+    
+6. Disable Development Build and Build App Bundle.
+    
+7. Configure the Android keystore for release signing.
+    
+8. Select Build to generate the signed APK.
+
+
 ## Install and run
 
 1. Transfer the APK in `APK/` to an Android device and install it, allowing installation from the chosen source if prompted.
