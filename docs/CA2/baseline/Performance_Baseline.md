@@ -48,3 +48,104 @@ These values represent single measurements and should not be interpreted as aver
 *Source: `baseline-sheet.md` (Week 3, Week 5, Week 7 and CA2 entries).*
 
 
+
+## Week 9 Lab A — Memory and Performance Baseline
+
+### Test Environment
+
+|Field|Value|
+|---|---|
+|Date|7 December 2026|
+|Device|OnePlus PHB110|
+|Android Version|Android 16 (API 36)|
+|Unity Version|6000.6.0f1|
+|Build|Android Development Build|
+|Quality Tier|Auto (Mid)|
+|High FPS|Off|
+|Target FPS|60|
+|Gameplay Test Duration|60 seconds|
+
+### Memory Budget Results
+
+|Category|Budget|Measured|Inside Budget?|
+|---|---|---|---|
+|Textures (incl. atlases)|64 MB|28.3 MB|Yes|
+|Audio (AudioClip)|8 MB|0.38 MB|Yes|
+|Managed Memory|64 MB|33.0 MB|Yes|
+|Total PSS|512 MiB|415.23 MiB|Yes|
+
+The project-specific memory budgets were established during Week 9. All sampled memory measurements are within these budgets.
+
+### Performance Results
+
+|Metric|Result|
+|---|---|
+|Mean Frame Time|16.63 ms|
+|P99 Frame Time|16.63 ms|
+|Estimated Average FPS|60.13 FPS|
+|GC Alloc (PlayerLoop, sample)|34 B|
+|GC Alloc (Script Update, sample)|0 B|
+|SetPass Calls (sample)|25|
+|Draw Calls|Unverified|
+|Batches|Not available|
+|Triangles (sample)|~53.78k|
+|Vertices (sample)|~103.85k|
+|Total Reserved Memory (sample)|0.77 GB|
+|Total PSS|415.23 MiB|
+|Total RSS|579.92 MiB|
+
+### Historical Comparison
+
+|Stage|Mean Frame Time|P99 Frame Time|
+|---|---|---|
+|Week 3|16.57 ms|16.53 ms|
+|Week 7 (Before Thermal Soak)|16.64 ms|16.92 ms|
+|Week 7 (After Thermal Soak)|16.58 ms|16.53 ms|
+|Week 9|16.63 ms|16.63 ms|
+
+### Conclusion
+
+The Week 9 build meets the 16.7 ms mean frame time budget and the P99 target of under 25 ms.
+
+Despite the addition of polished UI assets, background music, sound effects and additional gameplay features, measured frame times remain close to the previous baselines.
+
+All sampled memory measurements are within the proposed project budgets. No immediate memory optimization is required based on the available evidence.
+
+### Measurement Limitations
+
+- Historical and current measurements were collected on different devices and Android versions.
+    
+- Differences in build configurations and quality settings limit direct performance comparisons.
+    
+- Memory measurements represent individual snapshots rather than peak memory usage.
+    
+- Mean and P99 frame times were obtained using the existing frame-time logging script.
+    
+- Rendering and GC allocation results represent individual sampled frames.
+    
+- The Profiler reported zero draw calls despite active rendering. Draw calls and batches could not be reliably verified.
+    
+- The sampled PlayerLoop allocation of 34 B exceeds the 0 B steady-state allocation target.
+    
+- The actual duration represented by the saved Profiler capture was not independently verified.
+
+
+### Release APK Size
+
+|Metric|Value|
+|---|---|
+|APK Name|Forward-W09-release-test.apk|
+|Build Type|Signed Release|
+|CA2 APK Size|35.33 MiB|
+|Week 9 APK Size|40.3 MiB|
+|Size Increase|4.97 MiB (14.1%)|
+
+The APK size increased following the addition of polished UI assets, background music, sound effects and other project changes.
+
+The signed Release APK was successfully installed directly through the file manager on OnePlus PHB110 without ADB.
+
+Application launch, gameplay and ten pause-and-resume cycles were tested successfully.
+
+The contribution of individual assets to the APK size increase was not measured separately.
+
+

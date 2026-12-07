@@ -21,8 +21,6 @@ public class RunnerMovement : MonoBehaviour
 
     private Wallet wallet;
 
-    [SerializeField] private AudioSource audioSource;
-    [SerializeField] private AudioClip jumpSound;
     private bool isGameOver = false;
 
 
@@ -68,7 +66,7 @@ public class RunnerMovement : MonoBehaviour
         // Apply the wallet upgrade bonus to forward movement.
         if (wallet == null)
         {
-            wallet = FindFirstObjectByType<Wallet>();
+            wallet = FindAnyObjectByType<Wallet>();
         }
 
         int upgradeLevel = wallet != null ? wallet.Level : 0;
@@ -157,15 +155,12 @@ public class RunnerMovement : MonoBehaviour
     {
         if (LifecycleGuard.IsPaused || isGameOver || isJumping || isRolling) return;
 
-        if (audioSource != null && jumpSound != null)
-        {
-            audioSource.PlayOneShot(jumpSound);
-        }
+        // Play the jump sound after a successful jump.
+        AudioManager.Instance?.PlayJump();
 
         isJumping = true;
         jumpTimer = 0f;
 
-        // Play the roll animation.
         if (animator != null)
         {
             animator.SetTrigger("Jump");
@@ -202,6 +197,9 @@ public class RunnerMovement : MonoBehaviour
         if (other.CompareTag("Obstacle"))
         {
             isGameOver = true;
+
+            // Play the jump sound after a successful jump.
+            AudioManager.Instance?.PlayCollision();
 
             // Vibrate once when the runner hits an obstacle.
             Haptics.Pulse();
@@ -260,7 +258,7 @@ public class RunnerMovement : MonoBehaviour
         if (currentScore == lastDisplayedScore)
             return;
 
-        scoreText.SetText("Score: {0}", currentScore);
+        scoreText.SetText("{0} m", currentScore);
         lastDisplayedScore = currentScore;
     }
 

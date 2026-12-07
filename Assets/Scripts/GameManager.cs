@@ -24,7 +24,7 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
-        wallet = FindFirstObjectByType<Wallet>();
+        wallet = FindAnyObjectByType<Wallet>();
 
         attempt++;
         levelStartTime = Time.time;
