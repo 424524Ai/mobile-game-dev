@@ -162,3 +162,116 @@
 - The measurements were taken after rebuilding the application with portrait orientation locked.
     
 - The exact time until gameplay became interactive was not measured.
+
+
+
+## Week 9 Lab A — Memory Budget and Performance Baseline
+
+### Test Environment
+
+|Field|Value|
+|---|---|
+|Device|OnePlus PHB110|
+|Android Version|Android 16 (API 36)|
+|Unity Version|6000.6.0f1|
+|Build|Android Development Build|
+|Quality Tier Override|Auto|
+|Selected Quality Tier|Mid|
+|High FPS|Off|
+|Target FPS|60|
+|Gameplay Duration|60 seconds|
+|Measurement Tools|Unity Memory Profiler, ADB dumpsys meminfo|
+
+### Memory Budget
+
+|Category|Budget|Measured|Inside?|
+|---|---|---|---|
+|Textures (incl. atlases)|64 MB|28.3 MB|Yes|
+|Audio (AudioClip)|8 MB|0.38 MB|Yes|
+|Managed Memory|64 MB|33.0 MB|Yes|
+|Total PSS|512 MiB|415.23 MiB|Yes|
+
+### Additional Memory Measurements
+
+|Metric|Result|
+|---|---|
+|AudioClip Count|6|
+|AudioClip Allocated Size|387.7 KB|
+|RenderTexture|67.4 MB|
+|Cubemap|24.9 MB|
+|Managed Objects|2.0 MB|
+|Empty Managed Heap Space|2.7 MB|
+|Virtual Machine|28.2 MB|
+|Total Resident On Device|0.53 GB|
+|Total PSS|425,195 KiB (415.23 MiB)|
+|Total RSS|593,836 KiB (579.92 MiB)|
+
+### Analysis
+
+All measured values are within the proposed project memory budgets. Texture2D and AudioClip memory usage remain relatively low, while Total PSS uses approximately 81.1% of its budget.
+
+No immediate memory optimization is required based on this snapshot. However, further monitoring is necessary to ensure that memory usage remains within budget during longer gameplay sessions.
+
+### Notes and Limitations
+
+- Memory budgets were established during Week 9 because no explicit peak-memory target was documented in Week 3.
+    
+- These budgets are project-specific targets rather than universal limits prescribed by the lecturer.
+    
+- Audio memory represents AudioClip allocated size, not the entire audio system.
+    
+- Managed Memory includes the virtual machine, managed objects and empty heap space.
+    
+- Memory Profiler allocations and Android PSS represent different measurement scopes and should not be added together.
+    
+- The measurements represent individual snapshots rather than peak memory usage.
+    
+- Historical measurements were collected on a different device and Android version, limiting direct performance comparisons.
+
+### Performance Profiling
+
+|Metric|Target|Measured|Status|
+|---|---|---|---|
+|Mean Frame Time|≤ 16.7 ms|16.63 ms|Pass|
+|P99 Frame Time|< 25 ms|16.63 ms|Pass|
+|Estimated Average FPS|60 FPS|~60.13 FPS|Pass|
+|GC Alloc (PlayerLoop)|0 B|34 B|Above target (sample)|
+|GC Alloc (Script Update)|0 B|0 B|Pass (sample)|
+|SetPass Calls|Monitor|25|Recorded|
+|Draw Calls|Monitor|Unverified|Profiler reported 0|
+|Batches|Monitor|Not available|Unverified|
+|Triangles|Monitor|~53.78k|Recorded|
+|Vertices|Monitor|~103.85k|Recorded|
+|Total Reserved Memory|Monitor|0.77 GB|Recorded|
+
+### Historical Frame Time Comparison
+
+|Stage|Mean (ms)|P99 (ms)|
+|---|---|---|
+|Week 3|16.57|16.53|
+|Week 5|16.59|33.04|
+|Week 7 (Before Thermal Soak)|16.64|16.92|
+|Week 7 (After Thermal Soak)|16.58|16.53|
+|Week 9|16.63|16.63|
+
+### Performance Analysis
+
+The Week 9 build meets both the mean frame time and P99 targets. Despite the addition of polished UI assets, background music, sound effects and additional game features, the measured frame times remain close to the previous baselines.
+
+The sampled SetPass count decreased from 33 in CA2 to 25 in Week 9. Triangle and vertex counts were also lower in the sampled frame.
+
+The measured memory values are within the proposed project budgets. No immediate asset optimization is required based on the available measurements.
+
+### Measurement Limitations
+
+- Mean and P99 frame times were obtained using the existing frame-time logging script.
+    
+- Rendering and GC allocation measurements represent individual sampled frames rather than averages.
+    
+- The sampled PlayerLoop allocation of 34 B originated from Input System updates.
+    
+- Draw calls and batches could not be reliably verified using the Rendering Profiler.
+    
+- Differences in devices, build configurations, quality settings and gameplay conditions prevent a controlled before-and-after performance comparison.
+    
+- Historical frame-time values are retained as originally recorded.
