@@ -819,6 +819,7 @@ GameObject:
   - component: {fileID: 1334719434}
   - component: {fileID: 1334719433}
   - component: {fileID: 1334719432}
+  - component: {fileID: 1334719435}
   m_Layer: 5
   m_Name: PlayButton
   m_TagString: Untagged
@@ -940,6 +941,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1334719430}
   m_CullTransparentMesh: 1
+--- !u!114 &1334719435
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1334719430}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce55b78bc619e34e95333a37b96c187, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonClickSFX
 --- !u!1 &1461365337
 GameObject:
   m_ObjectHideFlags: 0
@@ -1256,6 +1269,7 @@ GameObject:
   - component: {fileID: 1548302598}
   - component: {fileID: 1548302597}
   - component: {fileID: 1548302596}
+  - component: {fileID: 1548302599}
   m_Layer: 5
   m_Name: SettingsButton
   m_TagString: Untagged
@@ -1389,6 +1403,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1548302594}
   m_CullTransparentMesh: 1
+--- !u!114 &1548302599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1548302594}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce55b78bc619e34e95333a37b96c187, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonClickSFX
 --- !u!1 &1603788838
 GameObject:
   m_ObjectHideFlags: 0
@@ -1401,6 +1427,7 @@ GameObject:
   - component: {fileID: 1603788842}
   - component: {fileID: 1603788841}
   - component: {fileID: 1603788840}
+  - component: {fileID: 1603788843}
   m_Layer: 5
   m_Name: BuyCoinsButton
   m_TagString: Untagged
@@ -1522,6 +1549,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1603788838}
   m_CullTransparentMesh: 1
+--- !u!114 &1603788843
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1603788838}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce55b78bc619e34e95333a37b96c187, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonClickSFX
 --- !u!1 &1643660665
 GameObject:
   m_ObjectHideFlags: 0

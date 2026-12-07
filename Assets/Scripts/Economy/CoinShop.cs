@@ -13,7 +13,7 @@ public class CoinShop : MonoBehaviour
     {
         if (wallet == null)
         {
-            wallet = FindFirstObjectByType<Wallet>();
+            wallet = FindAnyObjectByType<Wallet>();
         }
 
         if (wallet == null)

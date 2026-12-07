@@ -51,6 +51,10 @@ public class Wallet : MonoBehaviour
             ("coins_left", Coins));
 
         Changed?.Invoke();
+
+        // Play the sound after a successful upgrade.
+        AudioManager.Instance?.PlayUpgrade();
+
         return true;
     }
 }

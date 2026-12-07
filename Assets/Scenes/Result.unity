@@ -687,6 +687,7 @@ GameObject:
   - component: {fileID: 857572739}
   - component: {fileID: 857572738}
   - component: {fileID: 857572737}
+  - component: {fileID: 857572740}
   m_Layer: 5
   m_Name: MainMenuButton
   m_TagString: Untagged
@@ -808,6 +809,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 857572735}
   m_CullTransparentMesh: 1
+--- !u!114 &857572740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 857572735}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce55b78bc619e34e95333a37b96c187, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonClickSFX
 --- !u!1 &866265227
 GameObject:
   m_ObjectHideFlags: 0
@@ -1458,6 +1471,7 @@ GameObject:
   - component: {fileID: 1742995357}
   - component: {fileID: 1742995356}
   - component: {fileID: 1742995355}
+  - component: {fileID: 1742995358}
   m_Layer: 5
   m_Name: RetryButton
   m_TagString: Untagged
@@ -1579,6 +1593,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1742995353}
   m_CullTransparentMesh: 1
+--- !u!114 &1742995358
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1742995353}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce55b78bc619e34e95333a37b96c187, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonClickSFX
 --- !u!1 &1936704881
 GameObject:
   m_ObjectHideFlags: 0

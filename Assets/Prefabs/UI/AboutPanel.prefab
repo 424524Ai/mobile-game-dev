@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8220099208653907515}
   - component: {fileID: 1843546727560809581}
   - component: {fileID: 4621009755424854306}
+  - component: {fileID: 8274777276008594626}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -133,6 +134,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &8274777276008594626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 864267029198982730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce55b78bc619e34e95333a37b96c187, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonClickSFX
 --- !u!1 &1921314520382926268
 GameObject:
   m_ObjectHideFlags: 0
@@ -447,6 +460,7 @@ GameObject:
   - component: {fileID: 3777515867297984127}
   - component: {fileID: 4836221018245819787}
   - component: {fileID: 5773573924637919183}
+  - component: {fileID: 3067500767318607824}
   m_Layer: 5
   m_Name: FeedbackButton
   m_TagString: Untagged
@@ -568,6 +582,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &3067500767318607824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7353310714952945455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce55b78bc619e34e95333a37b96c187, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonClickSFX
 --- !u!1 &7542715888190583182
 GameObject:
   m_ObjectHideFlags: 0

@@ -14,7 +14,7 @@ public class WalletHud : MonoBehaviour
     private void OnEnable()
     {
         if (wallet == null)
-            wallet = FindFirstObjectByType<Wallet>();
+            wallet = FindAnyObjectByType<Wallet>();
 
         if (wallet == null)
         {

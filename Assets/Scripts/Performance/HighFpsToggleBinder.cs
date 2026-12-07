@@ -20,7 +20,7 @@ public class HighFpsToggleBinder : MonoBehaviour
         highFpsToggle.SetIsOnWithoutNotify(highFpsEnabled);
 
         // Find the persistent manager created in the Boot scene.
-        PerformanceMode performanceMode = FindFirstObjectByType<PerformanceMode>();
+        PerformanceMode performanceMode = FindAnyObjectByType<PerformanceMode>();
 
         if (performanceMode == null)
         {
