@@ -6,6 +6,8 @@ using TMPro;
 public class BuildStamp : MonoBehaviour
 {
     [SerializeField] private TMP_Text label;
+    // Set the actual build date before creating the final APK.
+    [SerializeField] private string buildDate;
 
     private void Start()
     {
@@ -28,6 +30,7 @@ public class BuildStamp : MonoBehaviour
 
         label.text =
             $"Version: v{Application.version}\n" +
+            $"Build Date: {buildDate}\n" +
             $"Build ID: {buildId}\n" +
             $"Device: {SystemInfo.deviceModel}\n" +
             $"OS: {SystemInfo.operatingSystem}\n" +
