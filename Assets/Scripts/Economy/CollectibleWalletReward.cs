@@ -8,7 +8,7 @@ public class CollectibleWalletReward : MonoBehaviour
 
     private void Awake()
     {
-        wallet = FindFirstObjectByType<Wallet>();
+        wallet = FindAnyObjectByType<Wallet>();
     }
 
     // Adds collected coins to the wallet.
@@ -20,6 +20,13 @@ public class CollectibleWalletReward : MonoBehaviour
             return;
         }
 
+        // Ignore invalid coin rewards.
+        if (amount <= 0)
+            return;
+
         wallet.EarnFromGameplay(amount);
+
+        // Play the coin pickup sound after awarding coins.
+        AudioManager.Instance?.PlayCoinPickup();
     }
 }

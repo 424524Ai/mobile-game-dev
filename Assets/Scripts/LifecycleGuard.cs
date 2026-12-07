@@ -5,13 +5,18 @@ public class LifecycleGuard : MonoBehaviour
     public static bool IsPaused { get; private set; }
     public static event System.Action<bool> PausedChanged;
 
-    // Home, app switch, incoming call, screen off: save HERE.
+    // Pause audio when the application enters the background.
     void OnApplicationPause(bool paused)
     {
-        if (!paused) return;           // resuming is a player choice
-        PlayerPrefs.Save();            // swap for your save system
+        AudioListener.pause = paused;
+
+        if (!paused)
+            return;
+
+        PlayerPrefs.Save();
         SetPaused(true);
     }
+
 
     // Notification shade, permission dialog, on-screen keyboard.
     void OnApplicationFocus(bool f) { if (!f) SetPaused(true); }
@@ -25,7 +30,7 @@ public class LifecycleGuard : MonoBehaviour
 
         IsPaused = value;
         Time.timeScale = value ? 0f : 1f;
-        AudioListener.pause = value;
+
         PausedChanged?.Invoke(value);
     }
 }
