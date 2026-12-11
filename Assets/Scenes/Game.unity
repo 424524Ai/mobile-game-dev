@@ -2726,7 +2726,6 @@ GameObject:
   - component: {fileID: 1295699745}
   - component: {fileID: 1295699747}
   - component: {fileID: 1295699748}
-  - component: {fileID: 1295699750}
   m_Layer: 0
   m_Name: Bootstrap
   m_TagString: Untagged
@@ -2788,18 +2787,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9b5a1c0d258317a408cb2b6c6133f417, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LifecycleGuard
---- !u!114 &1295699750
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1295699744}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 063ecffda260d2c40954e7fb6cad1b14, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FrameTimeSampler
 --- !u!1 &1301789085
 GameObject:
   m_ObjectHideFlags: 0
