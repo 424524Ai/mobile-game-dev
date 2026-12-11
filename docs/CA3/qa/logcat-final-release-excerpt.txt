@@ -1,0 +1,2 @@
+12-11 11:15:35.481 E/Unity   ( 8491): java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager"
+12-11 11:22:13.072 E/Unity   (15771): java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager"
